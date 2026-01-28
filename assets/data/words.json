@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "tier": 1,
+    "en": "The Car",
+    "es_primary": "El coche",
+    "es_synonym": "El auto",
+    "distractors": [
+      "El camino",
+      "La casa"
+    ]
+  },
+  {
+    "id": 2,
+    "tier": 1,
+    "en": "The Dog",
+    "es_primary": "El perro",
+    "es_synonym": "El can",
+    "distractors": [
+      "El gato",
+      "El pájaro"
+    ]
+  },
+  {
+    "id": 3,
+    "tier": 2,
+    "en": "To Speak",
+    "es_primary": "Hablar",
+    "es_synonym": "Platicar",
+    "distractors": [
+      "Caminar",
+      "Comer"
+    ]
+  },
+  {
+    "id": 4,
+    "tier": 3,
+    "en": "The Restaurant",
+    "es_primary": "El restaurante",
+    "es_synonym": "La fonda",
+    "distractors": [
+      "La tienda",
+      "El mercado"
+    ]
+  },
+  {
+    "id": 5,
+    "tier": 4,
+    "en": "Quickly",
+    "es_primary": "Rápidamente",
+    "es_synonym": "Velozmente",
+    "distractors": [
+      "Despacio",
+      "Tarde"
+    ]
+  },
+  {
+    "id": 6,
+    "tier": 5,
+    "en": "I would have gone",
+    "es_primary": "Yo habría ido",
+    "es_synonym": "Hubiera ido",
+    "distractors": [
+      "Yo fui",
+      "Yo iré"
+    ]
+  }
+]
